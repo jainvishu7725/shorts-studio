@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite
+*.sqlite3
+token.json
+client_secrets.json
+logs/*
+!logs/.gitkeep
+data/*
+!data/.gitkeep
